@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Подберите ноутбук по задачам, бюджету и приоритетам. Сравните характеристики и сохраните подходящие модели.">
+  <meta name="theme-color" content="#111620">
+  <title>44Laptop — подбор ноутбуков</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home"><span class="logo" aria-hidden="true"><span></span></span>44Laptop</a>
+      <nav aria-label="Основное меню">
+        <a href="#quiz" data-nav="quiz">Подбор</a>
+        <a href="#catalog" data-nav="catalog">Каталог</a>
+        <a href="#compare" data-nav="compare">Сравнение<span id="compare-count"></span></a>
+        <a href="#favorites" data-nav="favorites">Избранное</a>
+      </nav>
+      <span class="header-note">Подбор ноутбуков</span>
+    </div>
+  </header>
+  <main class="shell" id="app"></main>
+  <footer class="shell footer"><span>44Laptop • Учебный проект</span><span>Цены ориентировочные</span></footer>
+  <div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
