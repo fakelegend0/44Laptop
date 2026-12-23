@@ -64,7 +64,7 @@ function product(laptop,reason='') {
   return `<article class="panel product-card">${art(laptop)}<h3>${laptop.name}</h3><div class="price">${rub(laptop.price)}</div><p class="spec-summary">${summary(laptop)}</p><span class="tag">${laptop.use}</span>${reason?'<p class="muted">'+reason+'</p>':''}<div class="buttons">${detailButton(laptop)}${favoriteButton(laptop)}${compareButton(laptop)}</div></article>`;
 }
 function home() {
-  return `<section class="hero"><div><h1>Ноутбук под ваши задачи</h1><p>Выберите задачи, бюджет и приоритеты. 44Laptop покажет подходящие модели и объяснит свой выбор.</p><div class="buttons">${link('Начать подбор →','quiz','primary')}${link('Открыть каталог','catalog')}</div></div>${art()}</section>
+  return `<section class="hero"><div><h1>Ноутбук под ваши задачи</h1><p>Выберите задачи, бюджет и приоритеты. 44Laptop покажет подходящие модели и объяснит свой выбор.</p><div class="buttons">${link('Начать подбор →','quiz','primary')}${link('Открыть каталог','catalog')}</div></div><img class="hero-laptop" src="hero-laptop.png" width="813" height="600" alt="Ноутбук с синим экраном"></section>
   <h2 class="section-title">Как работает подбор</h2><section class="grid">
   ${[['◇','Расскажите о задачах','Отметьте, для чего будете использовать ноутбук, и укажите бюджет.'],['⌕','Посмотрите варианты','У каждой рекомендации есть краткое объяснение и характеристики.'],['▥','Сравните и сохраните','Откройте модели рядом и сохраните подходящий вариант в избранное.']].map(([icon,title,desc])=>`<article class="panel feature"><h3><span class="feature-icon">${icon}</span>${title}</h3><p>${desc}</p></article>`).join('')}</section>`;
 }

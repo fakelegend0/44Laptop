@@ -59,8 +59,7 @@ h3 { font-size: 20px; margin-bottom: 8px; }
 .screen::before,.screen::after { content: ""; position: absolute; width: 134%; height: 58%; border-radius: 38% 40% 28% 42%; transform: rotate(-17deg); left: -12%; bottom: -3%; background: color-mix(in srgb,var(--screen1),white 10%); opacity: .68; }
 .screen::after { bottom: -28%; transform: rotate(12deg); background: var(--screen2); opacity: .9; }
 .base { position: absolute; top: 85%; height: 16%; width: 100%; background: linear-gradient(#53677b,#263447 85%); border-radius: 0 0 45% 45% / 0 0 55% 55%; clip-path: polygon(8% 0,92% 0,100% 70%,98% 90%,2% 90%,0 70%); }
-.hero .laptop-art { background: radial-gradient(circle,transparent 0 39%,#334765 39.2% 39.5%,transparent 39.7% 48%,#334765 48.2% 48.5%,transparent 48.7% 60%,#334765 60.2% 60.5%,transparent 60.7%); min-height: 340px; }
-.hero .device { width: 95%; max-width: 448px; }
+.hero-laptop { display: block; width: 100%; max-width: 560px; height: auto; margin: auto; }
 .quiz { max-width: 690px; margin: 30px auto; }
 .progress { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-bottom: 36px; }
 .progress div { color: var(--muted); font-size: 14px; border-top: 5px solid var(--line); padding-top: 8px; }
@@ -122,7 +121,7 @@ th,td { border-bottom: 1px solid var(--line); padding: 12px; vertical-align: mid
   .header-note { display: none; }
   .header-inner { flex-wrap: wrap; padding-block: 12px; }
   .hero { grid-template-columns: 1fr; }
-  .hero .laptop-art { min-height: 250px; }
+  .hero-laptop { max-width: 460px; }
   .grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .catalog { grid-template-columns: 1fr; }
   .filters { position: static; }
@@ -134,7 +133,7 @@ th,td { border-bottom: 1px solid var(--line); padding: 12px; vertical-align: mid
   nav { gap: 2px; width: 100%; }
   nav a { font-size: 13px; padding: 9px; }
   .hero { padding: 21px; gap: 0; }
-  .hero .laptop-art { min-height: 205px; }
+  .hero-laptop { margin-top: 15px; }
   .grid,.choices,.detail { grid-template-columns: 1fr; }
   .catalog-card { grid-template-columns: 100px minmax(0,1fr); }
   .catalog-card .card-actions { grid-column: 1/-1; flex-direction: row; align-items: center; }
